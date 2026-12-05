@@ -7,7 +7,7 @@ Copyright © 2026 Abhiram Upadrashta — MIT License
 
 ## Easiest way — download the app
 
-1. Go to **https://bubbles.foo.ng/Peelbar/** and click **Download for Mac**
+1. Go to **https://zestaro.foo.ng/Peelbar/** and click **Download for Mac**
    (or download [Peelbar.zip](https://github.com/AbhiramUpadrashta/Peelbar/releases/latest/download/Peelbar.zip) directly).
 2. Open **Peelbar** from your Downloads folder and click **Move to Applications** — Peelbar installs itself.
 3. Open Peelbar from Applications. If macOS says it can't verify the app:
