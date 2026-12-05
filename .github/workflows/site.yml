@@ -1,4 +1,4 @@
-# The app's source code is private (AbhiramUpadrashta/Veilon-src). This public repo only builds and
+# The app's source code is private (AbhiramUpadrashta/Peelbar-src). This public repo only builds and
 # publishes the finished app and its website, so people can download it. A read-only deploy key
 # (secret SRC_KEY) lets these workflows check out the private code.
 name: Publish website
@@ -20,7 +20,7 @@ jobs:
       changed: ${{ steps.c.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
-        with: { repository: AbhiramUpadrashta/Veilon-src, ssh-key: "${{ secrets.SRC_KEY }}" }
+        with: { repository: AbhiramUpadrashta/Peelbar-src, ssh-key: "${{ secrets.SRC_KEY }}" }
       - id: c
         env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", FORCE: "${{ inputs.force }}" }
         run: |

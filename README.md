@@ -1,11 +1,11 @@
-# Veilon
+# Peelbar
 
-A quieter Mac menu bar. Free, by **Bubbles Aro**.
+A quieter Mac menu bar. Free, by **Mr Zestaro & Co**.
 
-**Website:** https://bubbles-hq.netlify.app/veilon/
+**Website:** https://bubbles-hq.netlify.app/peelbar/
 
-**Download:** [latest release](https://github.com/AbhiramUpadrashta/Veilon/releases/latest)
+**Download:** [latest release](https://github.com/AbhiramUpadrashta/Peelbar/releases/latest)
 
 This repository only publishes the finished app and its website. The source code is private.
 
-© 2026 Bubbles Aro
+© 2026 Mr Zestaro & Co
