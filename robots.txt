@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zestaro.foo.ng/Peelbar/sitemap.xml
